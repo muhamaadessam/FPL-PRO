@@ -1,4 +1,4 @@
-{"schemaVersion":1,"takenAt":"2026-11-28T20:12:30.523012Z","currentGameweekId":12,"nextGameweekId":13,"players":[
+{"schemaVersion":1,"takenAt":"2026-11-29T07:35:57.314786Z","currentGameweekId":12,"nextGameweekId":13,"players":[
 {"id":1,"webName":"Raya","team":1,"status":"d","news":"Shoulder injury - 75% chance of playing","newsAdded":"2026-11-21T19:00:05.753960Z","chanceOfPlayingThisRound":75,"chanceOfPlayingNextRound":75},
 {"id":2,"webName":"Arrizabalaga","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":3,"webName":"Meslier","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -112,7 +112,7 @@
 {"id":98,"webName":"Janelt","team":4,"status":"a","news":"","newsAdded":"2026-10-17T16:30:09.272910Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":99,"webName":"Milambo","team":4,"status":"i","news":"Lack of match fitness - Expected back 5 Dec","newsAdded":"2026-07-23T12:01:23.384798Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":100,"webName":"Carvalho","team":4,"status":"a","news":"","newsAdded":"2026-10-30T14:30:09.456391Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
-{"id":102,"webName":"Yarmoliuk","team":4,"status":"a","news":"","newsAdded":"2026-10-17T15:00:07.992801Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
+{"id":102,"webName":"Yarmoliuk","team":4,"status":"d","news":"Knock - 75% chance of playing","newsAdded":"2026-11-28T21:00:05.558457Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
 {"id":103,"webName":"Dasilva","team":4,"status":"a","news":"","newsAdded":"2026-09-04T13:30:08.371955Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":100},
 {"id":105,"webName":"Anthony","team":4,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":106,"webName":"Thiago","team":4,"status":"s","news":"Suspended until 5 Dec","newsAdded":"2026-11-08T14:30:09.097484Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
@@ -306,7 +306,7 @@
 {"id":261,"webName":"Iwobi","team":10,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":262,"webName":"Smith Rowe","team":10,"status":"i","news":"Hip injury - Expected back 29 Nov","newsAdded":"2026-11-20T11:30:05.541395Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":263,"webName":"Kevin","team":10,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
-{"id":264,"webName":"Bobb","team":10,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
+{"id":264,"webName":"Bobb","team":10,"status":"d","news":"Groin injury - 25% chance of playing","newsAdded":"2026-11-28T23:00:06.007355Z","chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":25},
 {"id":265,"webName":"Berge","team":10,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":266,"webName":"Cairney","team":10,"status":"a","news":"","newsAdded":"2026-11-06T10:30:09.529201Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":268,"webName":"King","team":10,"status":"a","news":"","newsAdded":"2026-11-07T20:00:09.169385Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
@@ -512,7 +512,7 @@
 {"id":415,"webName":"Dorgu","team":16,"status":"a","news":"","newsAdded":"2026-11-14T10:00:05.646862Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":416,"webName":"De Ligt","team":16,"status":"a","news":"","newsAdded":"2026-07-23T12:01:23.690880Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":417,"webName":"Dalot","team":16,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
-{"id":418,"webName":"Maguire","team":16,"status":"a","news":"","newsAdded":"2026-11-11T01:00:09.173434Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
+{"id":418,"webName":"Maguire","team":16,"status":"s","news":"Suspended until 5 Dec","newsAdded":"2026-11-28T21:00:05.849057Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":0},
 {"id":419,"webName":"Martinez","team":16,"status":"a","news":"","newsAdded":"2026-10-31T14:00:08.592593Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":420,"webName":"Yoro","team":16,"status":"a","news":"","newsAdded":"2026-11-22T17:00:05.657366Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":421,"webName":"Heaven","team":16,"status":"a","news":"","newsAdded":"2026-11-20T17:30:06.088714Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
