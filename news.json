@@ -1,4 +1,4 @@
-{"schemaVersion":1,"takenAt":"2026-11-29T20:38:10.694090Z","currentGameweekId":12,"nextGameweekId":13,"players":[
+{"schemaVersion":1,"takenAt":"2026-11-30T08:33:44.081394Z","currentGameweekId":12,"nextGameweekId":13,"players":[
 {"id":1,"webName":"Raya","team":1,"status":"a","news":"","newsAdded":"2026-11-21T19:00:05.753960Z","chanceOfPlayingThisRound":75,"chanceOfPlayingNextRound":100},
 {"id":2,"webName":"Arrizabalaga","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":3,"webName":"Meslier","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -331,7 +331,7 @@
 {"id":277,"webName":"Egan","team":11,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":278,"webName":"Hughes","team":11,"status":"d","news":"Groin injury - 50% chance of playing","newsAdded":"2026-08-02T09:00:11.030017Z","chanceOfPlayingThisRound":50,"chanceOfPlayingNextRound":50},
 {"id":279,"webName":"Ajayi","team":11,"status":"a","news":"","newsAdded":"2026-08-22T17:30:07.668197Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
-{"id":280,"webName":"Coyle","team":11,"status":"a","news":"","newsAdded":"2026-08-29T16:30:08.151841Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
+{"id":280,"webName":"Coyle","team":11,"status":"d","news":"Thigh injury - 75% chance of playing","newsAdded":"2026-11-29T22:30:05.487081Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
 {"id":281,"webName":"Drameh","team":11,"status":"u","news":"Has joined Genoa permanently","newsAdded":"2026-09-02T16:09:06.479140Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":282,"webName":"Giles","team":11,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":283,"webName":"Jacob","team":11,"status":"u","news":"Has joined Newport County on loan until January","newsAdded":"2026-08-02T09:00:11.038361Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
