@@ -1,4 +1,4 @@
-{"schemaVersion":1,"takenAt":"2026-12-04T01:05:12.643743Z","currentGameweekId":13,"nextGameweekId":14,"players":[
+{"schemaVersion":1,"takenAt":"2026-12-04T13:33:41.433671Z","currentGameweekId":13,"nextGameweekId":14,"players":[
 {"id":1,"webName":"Raya","team":1,"status":"a","news":"","newsAdded":"2026-11-21T19:00:05.753960Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":2,"webName":"Arrizabalaga","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":3,"webName":"Meslier","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -142,7 +142,7 @@
 {"id":127,"webName":"Gomez","team":5,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":128,"webName":"Buonanotte","team":5,"status":"u","news":"Has joined Elche on loan for the rest of the season","newsAdded":"2026-08-10T14:03:07.561436Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":129,"webName":"Ayari","team":5,"status":"a","news":"","newsAdded":"2026-08-30T18:00:07.935334Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
-{"id":130,"webName":"Wieffer","team":5,"status":"d","news":"Ankle injury - 75% chance of playing","newsAdded":"2026-11-29T18:30:05.336382Z","chanceOfPlayingThisRound":75,"chanceOfPlayingNextRound":75},
+{"id":130,"webName":"Wieffer","team":5,"status":"a","news":"","newsAdded":"2026-11-29T18:30:05.336382Z","chanceOfPlayingThisRound":75,"chanceOfPlayingNextRound":100},
 {"id":132,"webName":"Howell","team":5,"status":"u","news":"Has joined Leicester City on loan for the rest of the season","newsAdded":"2026-08-17T13:53:19.019938Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":133,"webName":"Watson","team":5,"status":"u","news":"Has joined Leicester City on loan for the rest of the season","newsAdded":"2026-08-03T14:05:44.459483Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":134,"webName":"Oriola","team":5,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -496,7 +496,7 @@
 {"id":409,"webName":"Mukasa","team":15,"status":"u","news":"has joined West Ham on loan for the rest of the seaon.","newsAdded":"2026-09-03T10:34:10.733520Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":410,"webName":"Monga","team":15,"status":"u","news":"Has joined Swansea City on loan for the rest of the season","newsAdded":"2026-09-02T16:02:01.136760Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":411,"webName":"Haaland","team":15,"status":"a","news":"","newsAdded":"2026-10-19T13:00:10.543876Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
-{"id":481,"webName":"Anderson","team":15,"status":"d","news":"Hip injury - 75% chance of playing","newsAdded":"2026-12-02T21:30:06.372340Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
+{"id":481,"webName":"Anderson","team":15,"status":"a","news":"","newsAdded":"2026-12-02T21:30:06.372340Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":587,"webName":"Rulli","team":15,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":616,"webName":"Bouaddi","team":15,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":621,"webName":"McAidoo","team":15,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
