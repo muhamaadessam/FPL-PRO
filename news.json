@@ -1,4 +1,4 @@
-{"schemaVersion":1,"takenAt":"2026-12-06T20:37:55.381313Z","currentGameweekId":14,"nextGameweekId":15,"players":[
+{"schemaVersion":1,"takenAt":"2026-12-07T08:23:47.434958Z","currentGameweekId":14,"nextGameweekId":15,"players":[
 {"id":1,"webName":"Raya","team":1,"status":"a","news":"","newsAdded":"2026-11-21T19:00:05.753960Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":2,"webName":"Arrizabalaga","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":3,"webName":"Meslier","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -528,7 +528,7 @@
 {"id":429,"webName":"Rashford","team":16,"status":"i","news":"Hip injury - Unknown return date","newsAdded":"2026-10-20T20:00:09.925594Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":430,"webName":"Mount","team":16,"status":"a","news":"","newsAdded":"2026-08-15T16:00:07.879135Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":431,"webName":"Amad","team":16,"status":"a","news":"","newsAdded":"2026-10-31T17:30:08.280248Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
-{"id":432,"webName":"Mainoo","team":16,"status":"a","news":"","newsAdded":"2026-10-12T21:30:09.006287Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
+{"id":432,"webName":"Mainoo","team":16,"status":"d","news":"Illness - 75% chance of playing","newsAdded":"2026-12-06T21:00:06.667965Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
 {"id":433,"webName":"Ugarte","team":16,"status":"i","news":"Knee injury - Unknown return date","newsAdded":"2026-07-23T12:01:23.706702Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":434,"webName":"J.Fletcher","team":16,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":435,"webName":"Lacey","team":16,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -626,7 +626,7 @@
 {"id":511,"webName":"Souza","team":19,"status":"u","news":"Has joined FC Porto on loan for the rest of the season","newsAdded":"2026-09-01T13:24:26.858636Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":512,"webName":"Kudus","team":19,"status":"a","news":"","newsAdded":"2026-07-23T12:01:23.848657Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":513,"webName":"Xavi","team":19,"status":"i","news":"Knee injury - Unknown return date","newsAdded":"2026-07-23T12:01:23.864304Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
-{"id":514,"webName":"Tel","team":19,"status":"i","news":"Ankle injury - Expected back 6 Dec","newsAdded":"2026-11-07T18:30:09.104275Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
+{"id":514,"webName":"Tel","team":19,"status":"i","news":"Ankle injury - Unknown return date","newsAdded":"2026-11-07T18:30:09.104275Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":515,"webName":"Maddison","team":19,"status":"a","news":"","newsAdded":"2026-10-24T19:00:10.113555Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":516,"webName":"Bentancur","team":19,"status":"a","news":"","newsAdded":"2026-10-10T18:30:09.519346Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":517,"webName":"Odobert","team":19,"status":"i","news":"Knee injury - Unknown return date","newsAdded":"2026-07-23T12:01:23.879434Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
