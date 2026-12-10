@@ -1,4 +1,4 @@
-{"schemaVersion":1,"takenAt":"2026-12-09T11:33:57.814589Z","currentGameweekId":14,"nextGameweekId":15,"players":[
+{"schemaVersion":1,"takenAt":"2026-12-10T03:12:43.549231Z","currentGameweekId":14,"nextGameweekId":15,"players":[
 {"id":1,"webName":"Raya","team":1,"status":"a","news":"","newsAdded":"2026-11-21T19:00:05.753960Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":2,"webName":"Arrizabalaga","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":3,"webName":"Meslier","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -441,7 +441,7 @@
 {"id":354,"webName":"Jaros","team":14,"status":"i","news":"Knee injury - Unknown return date","newsAdded":"2026-07-29T18:00:10.351066Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":355,"webName":"Davies","team":14,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":356,"webName":"Virgil","team":14,"status":"a","news":"","newsAdded":"2026-11-09T18:00:09.325472Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
-{"id":357,"webName":"Frimpong","team":14,"status":"d","news":"Illness - 75% chance of playing","newsAdded":"2026-12-05T12:30:05.588486Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
+{"id":357,"webName":"Frimpong","team":14,"status":"a","news":"","newsAdded":"2026-12-05T12:30:05.588486Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":358,"webName":"Kerkez","team":14,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":359,"webName":"Gomez","team":14,"status":"a","news":"","newsAdded":"2026-07-26T08:30:10.078473Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":360,"webName":"Bradley","team":14,"status":"i","news":"Knee injury - Expected back 12 Dec","newsAdded":"2026-07-23T12:01:23.565711Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
@@ -451,7 +451,7 @@
 {"id":364,"webName":"Tsimikas","team":14,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":365,"webName":"Ramsay","team":14,"status":"u","news":"Has joined St Mirren on loan for the rest of the season","newsAdded":"2026-08-26T14:05:26.748768Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":366,"webName":"Wirtz","team":14,"status":"a","news":"","newsAdded":"2026-10-25T17:00:09.888666Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
-{"id":367,"webName":"Gakpo","team":14,"status":"d","news":"Calf injury - 50% chance of playing","newsAdded":"2026-11-22T16:30:05.520808Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":50},
+{"id":367,"webName":"Gakpo","team":14,"status":"a","news":"","newsAdded":"2026-11-22T16:30:05.520808Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":100},
 {"id":368,"webName":"Szoboszlai","team":14,"status":"a","news":"","newsAdded":"2026-10-17T15:00:08.293301Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":369,"webName":"Ngumoha","team":14,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":370,"webName":"Chiesa","team":14,"status":"a","news":"","newsAdded":"2026-08-27T13:30:07.598926Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
