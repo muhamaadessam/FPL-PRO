@@ -1,4 +1,4 @@
-{"schemaVersion":1,"takenAt":"2026-12-17T18:26:44.401352Z","currentGameweekId":15,"nextGameweekId":16,"players":[
+{"schemaVersion":1,"takenAt":"2026-12-17T22:49:30.002206Z","currentGameweekId":15,"nextGameweekId":16,"players":[
 {"id":1,"webName":"Raya","team":1,"status":"a","news":"","newsAdded":"2026-11-21T19:00:05.753960Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":2,"webName":"Arrizabalaga","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":3,"webName":"Meslier","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -335,7 +335,7 @@
 {"id":279,"webName":"Ajayi","team":11,"status":"a","news":"","newsAdded":"2026-08-22T17:30:07.668197Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":280,"webName":"Coyle","team":11,"status":"a","news":"","newsAdded":"2026-11-29T22:30:05.487081Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":281,"webName":"Drameh","team":11,"status":"u","news":"Has joined Genoa permanently","newsAdded":"2026-09-02T16:09:06.479140Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
-{"id":282,"webName":"Giles","team":11,"status":"a","news":"","newsAdded":"2026-12-03T20:00:06.178533Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
+{"id":282,"webName":"Giles","team":11,"status":"i","news":"Calf injury - Expected back 26 Dec","newsAdded":"2026-12-17T22:00:06.258956Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":0},
 {"id":283,"webName":"Jacob","team":11,"status":"u","news":"Has joined Newport County on loan until January","newsAdded":"2026-08-02T09:00:11.038361Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":284,"webName":"McCarthy","team":11,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":285,"webName":"McNair","team":11,"status":"a","news":"","newsAdded":"2026-09-09T13:30:08.327907Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
