@@ -1,4 +1,4 @@
-{"schemaVersion":1,"takenAt":"2026-12-18T16:15:12.740339Z","currentGameweekId":15,"nextGameweekId":16,"players":[
+{"schemaVersion":1,"takenAt":"2026-12-18T20:32:58.841227Z","currentGameweekId":15,"nextGameweekId":16,"players":[
 {"id":1,"webName":"Raya","team":1,"status":"a","news":"","newsAdded":"2026-11-21T19:00:05.753960Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":2,"webName":"Arrizabalaga","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":3,"webName":"Meslier","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -99,7 +99,7 @@
 {"id":84,"webName":"Collins","team":4,"status":"i","news":"Knee injury - Expected back 26 Dec","newsAdded":"2026-11-16T19:00:05.204970Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":85,"webName":"Van den Berg","team":4,"status":"a","news":"","newsAdded":"2026-08-15T15:30:06.416627Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":86,"webName":"Lewis-Potter","team":4,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
-{"id":87,"webName":"Ajer","team":4,"status":"d","news":"Illness - 75% chance of playing","newsAdded":"2026-12-12T14:30:05.953302Z","chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":75},
+{"id":87,"webName":"Ajer","team":4,"status":"a","news":"","newsAdded":"2026-12-12T14:30:05.953302Z","chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":100},
 {"id":88,"webName":"Kayode","team":4,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":89,"webName":"Henry","team":4,"status":"i","news":"Hip injury - Unknown return date","newsAdded":"2026-10-27T16:30:09.444144Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":90,"webName":"Hickey","team":4,"status":"i","news":"Hamstring injury - Expected back 19 Dec","newsAdded":"2026-11-17T11:00:05.107723Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
@@ -150,7 +150,7 @@
 {"id":137,"webName":"Tzimas","team":5,"status":"d","news":"Lack of match fitness - 50% chance of playing","newsAdded":"2026-07-23T12:01:23.432796Z","chanceOfPlayingThisRound":50,"chanceOfPlayingNextRound":50},
 {"id":138,"webName":"Kostoulas","team":5,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":139,"webName":"Ferguson","team":5,"status":"i","news":"Ankle injury - Unknown return date","newsAdded":"2026-07-23T12:01:23.448357Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
-{"id":328,"webName":"Struijk","team":5,"status":"a","news":"","newsAdded":"2026-10-16T17:30:09.428175Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
+{"id":328,"webName":"Struijk","team":5,"status":"d","news":"Unspecified injury - 75% chance of playing","newsAdded":"2026-12-18T16:30:06.447312Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
 {"id":504,"webName":"Vuskovic","team":5,"status":"a","news":"","newsAdded":"2026-11-29T15:30:06.190202Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":594,"webName":"David","team":5,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":600,"webName":"Osman","team":5,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
