@@ -1,4 +1,4 @@
-{"schemaVersion":1,"takenAt":"2026-12-19T21:25:34.877555Z","currentGameweekId":16,"nextGameweekId":17,"players":[
+{"schemaVersion":1,"takenAt":"2026-12-20T05:11:08.435310Z","currentGameweekId":16,"nextGameweekId":17,"players":[
 {"id":1,"webName":"Raya","team":1,"status":"a","news":"","newsAdded":"2026-11-21T19:00:05.753960Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":2,"webName":"Arrizabalaga","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":3,"webName":"Meslier","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -567,7 +567,7 @@
 {"id":466,"webName":"Neave","team":17,"status":"u","news":"Has joined Wolves on loan for the rest of the season","newsAdded":"2026-09-04T12:37:43.515176Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":559,"webName":"Bamba","team":17,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":567,"webName":"Horníček","team":17,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
-{"id":593,"webName":"Dedić","team":17,"status":"a","news":"","newsAdded":"2026-12-06T15:00:05.854343Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
+{"id":593,"webName":"Dedić","team":17,"status":"d","news":"Hamstring injury - 75% chance of playing","newsAdded":"2026-12-19T21:30:07.421023Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
 {"id":609,"webName":"Shahar","team":17,"status":"u","news":"has joined Arouca on loan for the rest of the seaon.","newsAdded":"2026-09-11T14:41:57.406766Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":634,"webName":"Fernandez-Pardo","team":17,"status":"a","news":"","newsAdded":"2026-11-29T14:30:06.094566Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":659,"webName":"Miley","team":17,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
