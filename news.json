@@ -1,4 +1,4 @@
-{"schemaVersion":1,"takenAt":"2026-12-20T21:41:20.577417Z","currentGameweekId":16,"nextGameweekId":17,"players":[
+{"schemaVersion":1,"takenAt":"2026-12-21T15:35:09.185626Z","currentGameweekId":16,"nextGameweekId":17,"players":[
 {"id":1,"webName":"Raya","team":1,"status":"a","news":"","newsAdded":"2026-11-21T19:00:05.753960Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":2,"webName":"Arrizabalaga","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":3,"webName":"Meslier","team":1,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
@@ -376,7 +376,7 @@
 {"id":302,"webName":"Button","team":12,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":303,"webName":"Kipré","team":12,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":304,"webName":"O'Shea","team":12,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
-{"id":305,"webName":"Davis","team":12,"status":"d","news":"Unspecified injury - 75% chance of playing","newsAdded":"2026-12-20T15:00:06.505920Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
+{"id":305,"webName":"Davis","team":12,"status":"d","news":"Illness - 75% chance of playing","newsAdded":"2026-12-20T15:00:06.505920Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
 {"id":306,"webName":"Greaves","team":12,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":307,"webName":"Johnson","team":12,"status":"u","news":"Has joined Stoke City on loan for the rest of the season","newsAdded":"2026-09-04T12:36:56.236331Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":308,"webName":"Furlong","team":12,"status":"i","news":"Knee injury - Unknown return date","newsAdded":"2026-12-04T14:30:06.267186Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
@@ -389,7 +389,7 @@
 {"id":315,"webName":"Fatawu","team":12,"status":"a","news":"","newsAdded":"2026-09-19T15:30:10.126897Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":316,"webName":"Emersonn","team":12,"status":"a","news":"","newsAdded":"2026-08-31T09:30:08.306145Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
 {"id":317,"webName":"Hirst","team":12,"status":"u","news":"Has joined Stoke City permanently","newsAdded":"2026-08-21T13:06:08.606019Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
-{"id":318,"webName":"Philogene","team":12,"status":"a","news":"","newsAdded":"2026-08-25T11:30:07.532993Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":100},
+{"id":318,"webName":"Philogene","team":12,"status":"d","news":"Illness - 75% chance of playing","newsAdded":"2026-12-21T10:30:07.302825Z","chanceOfPlayingThisRound":100,"chanceOfPlayingNextRound":75},
 {"id":319,"webName":"Szmodics","team":12,"status":"u","news":"Has joined Derby County on loan for the rest of the season","newsAdded":"2026-08-17T13:51:41.713979Z","chanceOfPlayingThisRound":0,"chanceOfPlayingNextRound":0},
 {"id":320,"webName":"Akpom","team":12,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
 {"id":321,"webName":"Walle Egeli","team":12,"status":"a","news":"","newsAdded":null,"chanceOfPlayingThisRound":null,"chanceOfPlayingNextRound":null},
